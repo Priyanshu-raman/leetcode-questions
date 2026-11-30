@@ -4,14 +4,12 @@ class Solution {
         for(int i=0;i<k;i++){
             sum+=nums[i];
         }
-        double avg=sum/k;
-        double max= avg;
+        double avg= sum/k;
+        double max=avg;
         for(int i=k;i<nums.length;i++){
-            sum=sum-nums[i-k]+nums[i];
+            sum=sum+nums[i]-nums[i-k];
             avg=sum/k;
-            if(avg>max){
-                max=avg;
-            }
+            max=Math.max(max,avg);
         }
         return max;
     }
