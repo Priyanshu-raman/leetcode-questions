@@ -199,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/1768-merge-strings-alternately) |
 | [1927-sum-game](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/1927-sum-game) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2409-count-days-spent-together](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -525,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Priyanshu-raman/leetcode-questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
